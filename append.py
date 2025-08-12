@@ -1,0 +1,9 @@
+numeros = [6,7,8]
+numeros.append(1)
+numeros.append(2)
+numeros.append(3)
+numeros.append(4)
+numeros.append(5)
+print(numeros)
+
+
